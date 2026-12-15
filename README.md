@@ -81,9 +81,10 @@ Lalu buka `http://127.0.0.1:8000/equipments`.
 
 ## Tangkapan layar
 
-Gambar kode di bawah digambar utuh dari berkas sumbernya (baris pertama sampai
-terakhir) dengan pewarnaan sintaks, sedangkan gambar web dan terminal adalah
-potret jendela sungguhan.
+Gambar kode di bawah adalah potret jendela VS Code yang benar-benar dibuka. Berkas
+yang lebih panjang dari satu layar digulir bertahap lalu potretnya disambung pada
+baris yang sama, sehingga seluruh kode dari baris pertama sampai terakhir tampil
+utuh. Gambar web dan terminal juga potret jendela sungguhan.
 
 ### Kode
 
